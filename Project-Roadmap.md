@@ -20,6 +20,7 @@ The 0.0.x stage is particularly well-documented to prevent feature creep and com
  * Basic serving of static/dynamic content
 
 **Adjudicator**
+
 _Nonexistent_
 
 ## 0.0.2
@@ -32,6 +33,7 @@ _Nonexistent_
  * Extension of game data API methods
 
 **Adjudicator**
+
 _Nonexistent_
 
 ## 0.0.3
@@ -40,9 +42,11 @@ _Nonexistent_
  * Game page
 
 **Server**
+
 _No new features_
 
 **Adjudicator**
+
 _Nonexistent_
 
 ## 0.0.4
@@ -50,13 +54,16 @@ _Nonexistent_
  * Interactive map and move submission
 
 **Server**
+
 _No new features_
 
 **Adjudicator**
+
 _Nonexistent_
 
 ## 0.0.5
 **Website**
+
 _No new features_
 
 **Server**
