@@ -23,7 +23,7 @@ The 0.0.x stage is particularly well-documented to prevent feature creep and com
 
 _Nonexistent_
 
-## 0.0.2
+## ~~0.0.2~~ COMPLETE!
 
 **Website**
  * Profile page
