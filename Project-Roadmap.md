@@ -36,7 +36,7 @@ _Nonexistent_
 
 _Nonexistent_
 
-## 0.0.3
+## ~~0.0.3~~ COMPLETE!
 
 **Website**
  * Game page
